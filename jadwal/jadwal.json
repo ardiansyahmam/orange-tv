@@ -1,14 +1,6 @@
 {
-  "diperbarui": "2026-11-28T23:11:41Z",
+  "diperbarui": "2026-11-29T23:11:38Z",
   "jadwal": [
-    {
-      "tim": "Arsenal",
-      "lawan": "Manchester City",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T16:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Chelsea",
       "lawan": "Liverpool",
@@ -50,115 +42,123 @@
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Udinese",
-      "lawan": "Fiorentina",
+      "tim": "Lecce",
+      "lawan": "Atalanta",
       "kompetisi": "Serie A",
       "kandang": true,
-      "kickoff_utc": "2026-11-29T11:30:00Z",
+      "kickoff_utc": "2026-11-30T17:30:00Z",
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Everton",
-      "lawan": "Liverpool",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T12:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Valencia",
-      "lawan": "Osasuna",
-      "kompetisi": "La Liga",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T13:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Sassuolo",
-      "lawan": "Napoli",
+      "tim": "Cagliari",
+      "lawan": "AC Milan",
       "kompetisi": "Serie A",
       "kandang": true,
-      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "kickoff_utc": "2026-11-30T19:45:00Z",
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Fulham",
-      "lawan": "Bournemouth",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Brighton and Hove Albion",
-      "lawan": "Newcastle United",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Crystal Palace",
-      "lawan": "Hull City",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Sunderland",
-      "lawan": "Tottenham Hotspur",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T14:05:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Freiburg",
-      "lawan": "RB Leipzig",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Deportivo de A Coruña",
-      "lawan": "Barcelona",
+      "tim": "Espanyol",
+      "lawan": "Getafe",
       "kompetisi": "La Liga",
       "kandang": true,
-      "kickoff_utc": "2026-11-29T15:15:00Z",
+      "kickoff_utc": "2026-11-30T20:00:00Z",
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Hoffenheim",
-      "lawan": "Augsburg",
+      "tim": "Coventry City",
+      "lawan": "Ipswich Town",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-01T20:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Liverpool",
+      "lawan": "Sunderland",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Chelsea",
+      "lawan": "Crystal Palace",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Manchester City",
+      "lawan": "Leeds United",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Hull City",
+      "lawan": "Nottingham Forest",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Newcastle United",
+      "lawan": "Manchester United",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bournemouth",
+      "lawan": "Brighton and Hove Albion",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Brentford",
+      "lawan": "Arsenal",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Aston Villa",
+      "lawan": "Everton",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Tottenham Hotspur",
+      "lawan": "Fulham",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-03T20:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bayern Munich",
+      "lawan": "Paderborn",
       "kompetisi": "Bundesliga",
       "kandang": true,
-      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "kickoff_utc": "2026-12-04T19:30:00Z",
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Roma",
-      "lawan": "Monza",
+      "tim": "Bologna",
+      "lawan": "Roma",
       "kompetisi": "Serie A",
       "kandang": true,
-      "kickoff_utc": "2026-11-29T17:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Celta Vigo",
-      "lawan": "Villarreal",
-      "kompetisi": "La Liga",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T17:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Borussia Dortmund",
-      "lawan": "Bayer Leverkusen",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-11-29T18:30:00Z",
+      "kickoff_utc": "2026-12-04T19:45:00Z",
       "sumber": "thesportsdb"
     }
   ]
