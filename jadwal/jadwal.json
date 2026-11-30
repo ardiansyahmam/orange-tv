@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-11-29T23:11:38Z",
+  "diperbarui": "2026-11-30T23:11:44Z",
   "jadwal": [
     {
       "tim": "Chelsea",
@@ -39,30 +39,6 @@
       "kompetisi": "Liga Champions",
       "kandang": true,
       "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Lecce",
-      "lawan": "Atalanta",
-      "kompetisi": "Serie A",
-      "kandang": true,
-      "kickoff_utc": "2026-11-30T17:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Cagliari",
-      "lawan": "AC Milan",
-      "kompetisi": "Serie A",
-      "kandang": true,
-      "kickoff_utc": "2026-11-30T19:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Espanyol",
-      "lawan": "Getafe",
-      "kompetisi": "La Liga",
-      "kandang": true,
-      "kickoff_utc": "2026-11-30T20:00:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -159,6 +135,30 @@
       "kompetisi": "Serie A",
       "kandang": true,
       "kickoff_utc": "2026-12-04T19:45:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Monza",
+      "lawan": "Como",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T14:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Freiburg",
+      "lawan": "Hoffenheim",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bayer Leverkusen",
+      "lawan": "Borussia Mönchengladbach",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T14:30:00Z",
       "sumber": "thesportsdb"
     }
   ]
