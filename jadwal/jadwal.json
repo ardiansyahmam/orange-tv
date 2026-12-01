@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-11-30T23:11:44Z",
+  "diperbarui": "2026-12-01T23:11:32Z",
   "jadwal": [
     {
       "tim": "Chelsea",
@@ -39,14 +39,6 @@
       "kompetisi": "Liga Champions",
       "kandang": true,
       "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Coventry City",
-      "lawan": "Ipswich Town",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-01T20:00:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -156,6 +148,14 @@
     {
       "tim": "Bayer Leverkusen",
       "lawan": "Borussia Mönchengladbach",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Augsburg",
+      "lawan": "Köln",
       "kompetisi": "Bundesliga",
       "kandang": true,
       "kickoff_utc": "2026-12-05T14:30:00Z",
