@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-02T23:11:36Z",
+  "diperbarui": "2026-12-03T23:11:58Z",
   "jadwal": [
     {
       "tim": "Chelsea",
@@ -39,14 +39,6 @@
       "kompetisi": "Liga Champions",
       "kandang": true,
       "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Tottenham Hotspur",
-      "lawan": "Fulham",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-03T20:00:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -157,6 +149,14 @@
       "tim": "Nottingham Forest",
       "lawan": "Brighton and Hove Albion",
       "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Eintracht Frankfurt",
+      "lawan": "Werder Bremen",
+      "kompetisi": "Bundesliga",
       "kandang": true,
       "kickoff_utc": "2026-12-05T17:30:00Z",
       "sumber": "thesportsdb"
