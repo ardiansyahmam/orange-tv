@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-03T23:11:58Z",
+  "diperbarui": "2026-12-04T23:11:38Z",
   "jadwal": [
     {
       "tim": "Chelsea",
@@ -39,22 +39,6 @@
       "kompetisi": "Liga Champions",
       "kandang": true,
       "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Bayern Munich",
-      "lawan": "Paderborn",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-04T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Bologna",
-      "lawan": "Roma",
-      "kompetisi": "Serie A",
-      "kandang": true,
-      "kickoff_utc": "2026-12-04T19:45:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -159,6 +143,22 @@
       "kompetisi": "Bundesliga",
       "kandang": true,
       "kickoff_utc": "2026-12-05T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Napoli",
+      "lawan": "Lecce",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T19:45:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Brentford",
+      "lawan": "Manchester City",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2026-12-05T20:00:00Z",
       "sumber": "thesportsdb"
     }
   ]
