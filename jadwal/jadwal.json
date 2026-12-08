@@ -1,14 +1,6 @@
 {
-  "diperbarui": "2026-12-07T23:11:36Z",
+  "diperbarui": "2026-12-08T23:11:37Z",
   "jadwal": [
-    {
-      "tim": "Barcelona",
-      "lawan": "Manchester City",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Arsenal",
       "lawan": "Real Madrid",
@@ -26,70 +18,6 @@
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Villarreal",
-      "lawan": "Sabah Baku",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T17:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Viking",
-      "lawan": "Feyenoord",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T17:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Manchester United",
-      "lawan": "RB Leipzig",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Aston Villa",
-      "lawan": "Paris Saint-Germain",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Bayern Munich",
-      "lawan": "Slavia Prague",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Napoli",
-      "lawan": "Club Brugge",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Roma",
-      "lawan": "Sporting CP",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "AEK Athens",
-      "lawan": "Galatasaray",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
       "tim": "Real Betis",
       "lawan": "Como",
       "kompetisi": "Liga Champions",
@@ -103,6 +31,14 @@
       "kompetisi": "Liga Champions",
       "kandang": true,
       "kickoff_utc": "2026-12-09T17:45:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Rayo Vallecano",
+      "lawan": "Athletic Bilbao",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-09T19:00:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -159,6 +95,70 @@
       "kompetisi": "Bundesliga",
       "kandang": true,
       "kickoff_utc": "2026-12-12T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Stuttgart",
+      "lawan": "Union Berlin",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Paderborn",
+      "lawan": "Elversberg",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Köln",
+      "lawan": "RB Leipzig",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Borussia Mönchengladbach",
+      "lawan": "Eintracht Frankfurt",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-12T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Mainz",
+      "lawan": "Freiburg",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-13T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Hoffenheim",
+      "lawan": "Bayern Munich",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-13T16:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Werder Bremen",
+      "lawan": "Bayer Leverkusen",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-13T18:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bayern Munich",
+      "lawan": "Werder Bremen",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-18T19:30:00Z",
       "sumber": "thesportsdb"
     }
   ]
