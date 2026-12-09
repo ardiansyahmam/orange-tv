@@ -1,86 +1,6 @@
 {
-  "diperbarui": "2026-12-08T23:11:37Z",
+  "diperbarui": "2026-12-09T23:11:44Z",
   "jadwal": [
-    {
-      "tim": "Arsenal",
-      "lawan": "Real Madrid",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Borussia Dortmund",
-      "lawan": "Inter Milan",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Real Betis",
-      "lawan": "Como",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T17:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Slovan Bratislava",
-      "lawan": "Shakhtar Donetsk",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T17:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Rayo Vallecano",
-      "lawan": "Athletic Bilbao",
-      "kompetisi": "La Liga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T19:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Liverpool",
-      "lawan": "Porto",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Lens",
-      "lawan": "Bodø/Glimt",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Stuttgart",
-      "lawan": "Lille",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "PSV Eindhoven",
-      "lawan": "Atlético Madrid",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "LASK",
-      "lawan": "Fenerbahçe",
-      "kompetisi": "Liga Champions",
-      "kandang": true,
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Hamburg",
       "lawan": "Schalke 04",
@@ -159,6 +79,70 @@
       "kompetisi": "Bundesliga",
       "kandang": true,
       "kickoff_utc": "2026-12-18T19:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Mainz",
+      "lawan": "Köln",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bayer Leverkusen",
+      "lawan": "Eintracht Frankfurt",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Augsburg",
+      "lawan": "Paderborn",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Elversberg",
+      "lawan": "Hamburg",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "RB Leipzig",
+      "lawan": "Borussia Dortmund",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Freiburg",
+      "lawan": "Stuttgart",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-20T14:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Union Berlin",
+      "lawan": "Hoffenheim",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Schalke 04",
+      "lawan": "Borussia Mönchengladbach",
+      "kompetisi": "Bundesliga",
+      "kandang": true,
+      "kickoff_utc": "2026-12-20T18:30:00Z",
       "sumber": "thesportsdb"
     }
   ]
