@@ -1,14 +1,6 @@
 {
-  "diperbarui": "2026-12-10T23:14:07Z",
+  "diperbarui": "2026-12-11T23:11:32Z",
   "jadwal": [
-    {
-      "tim": "Hamburg",
-      "lawan": "Schalke 04",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-11T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Borussia Dortmund",
       "lawan": "Augsburg",
