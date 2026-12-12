@@ -1,46 +1,6 @@
 {
-  "diperbarui": "2026-12-11T23:11:32Z",
+  "diperbarui": "2026-12-12T23:11:38Z",
   "jadwal": [
-    {
-      "tim": "Borussia Dortmund",
-      "lawan": "Augsburg",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-12T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Stuttgart",
-      "lawan": "Union Berlin",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-12T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Paderborn",
-      "lawan": "Elversberg",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-12T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Köln",
-      "lawan": "RB Leipzig",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-12T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Borussia Mönchengladbach",
-      "lawan": "Eintracht Frankfurt",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-12T17:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Mainz",
       "lawan": "Freiburg",
