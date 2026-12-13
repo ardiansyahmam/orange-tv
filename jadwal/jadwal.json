@@ -1,30 +1,6 @@
 {
-  "diperbarui": "2026-12-12T23:11:38Z",
+  "diperbarui": "2026-12-13T23:11:44Z",
   "jadwal": [
-    {
-      "tim": "Mainz",
-      "lawan": "Freiburg",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-13T14:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Hoffenheim",
-      "lawan": "Bayern Munich",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-13T16:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Werder Bremen",
-      "lawan": "Bayer Leverkusen",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-13T18:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Bayern Munich",
       "lawan": "Werder Bremen",
