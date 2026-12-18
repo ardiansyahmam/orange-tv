@@ -1,14 +1,6 @@
 {
-  "diperbarui": "2026-12-17T23:11:31Z",
+  "diperbarui": "2026-12-18T23:12:26Z",
   "jadwal": [
-    {
-      "tim": "Bayern Munich",
-      "lawan": "Werder Bremen",
-      "kompetisi": "Bundesliga",
-      "kandang": true,
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Mainz",
       "lawan": "Köln",
