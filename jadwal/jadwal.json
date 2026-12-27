@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-26T23:11:43Z",
+  "diperbarui": "2026-12-27T23:11:35Z",
   "jadwal": [
     {
       "tim": "Manchester City",
@@ -15,30 +15,6 @@
       "kompetisi": "Serie A",
       "kandang": true,
       "kickoff_utc": "2027-01-10T19:45:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Coventry City",
-      "lawan": "Chelsea",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-27T14:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Manchester United",
-      "lawan": "Nottingham Forest",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-27T16:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Crystal Palace",
-      "lawan": "Arsenal",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-27T19:00:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -159,6 +135,30 @@
       "kompetisi": "Serie A",
       "kandang": true,
       "kickoff_utc": "2027-01-02T14:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Torino",
+      "lawan": "Venezia",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T14:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Liverpool",
+      "lawan": "Coventry City",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Arsenal",
+      "lawan": "Ipswich Town",
+      "kompetisi": "Premier League",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T15:00:00Z",
       "sumber": "thesportsdb"
     }
   ]
