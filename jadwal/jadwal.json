@@ -1,14 +1,6 @@
 {
-  "diperbarui": "2026-12-27T23:11:35Z",
+  "diperbarui": "2026-12-28T23:11:49Z",
   "jadwal": [
-    {
-      "tim": "Manchester City",
-      "lawan": "Tottenham Hotspur",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2027-01-03T16:30:00Z",
-      "sumber": "thesportsdb"
-    },
     {
       "tim": "Inter Milan",
       "lawan": "Juventus",
@@ -18,107 +10,11 @@
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Tottenham Hotspur",
-      "lawan": "Brighton and Hove Albion",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-29T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Hull City",
-      "lawan": "Leeds United",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-29T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Everton",
-      "lawan": "Manchester City",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-29T20:15:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Manchester United",
-      "lawan": "Sunderland",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Newcastle United",
-      "lawan": "Nottingham Forest",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Fulham",
-      "lawan": "Arsenal",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Crystal Palace",
-      "lawan": "Bournemouth",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Coventry City",
-      "lawan": "Brentford",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Ipswich Town",
-      "lawan": "Chelsea",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T20:15:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Aston Villa",
-      "lawan": "Liverpool",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2026-12-30T20:15:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Leeds United",
-      "lawan": "Everton",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2027-01-01T20:00:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
       "tim": "Cagliari",
       "lawan": "Genoa",
       "kompetisi": "Serie A",
       "kandang": true,
       "kickoff_utc": "2027-01-02T11:30:00Z",
-      "sumber": "thesportsdb"
-    },
-    {
-      "tim": "Brighton and Hove Albion",
-      "lawan": "Manchester United",
-      "kompetisi": "Premier League",
-      "kandang": true,
-      "kickoff_utc": "2027-01-02T12:30:00Z",
       "sumber": "thesportsdb"
     },
     {
@@ -146,19 +42,123 @@
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Liverpool",
-      "lawan": "Coventry City",
-      "kompetisi": "Premier League",
+      "tim": "Levante",
+      "lawan": "Valencia",
+      "kompetisi": "La Liga",
       "kandang": true,
-      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "kickoff_utc": "2027-01-02T15:15:00Z",
       "sumber": "thesportsdb"
     },
     {
-      "tim": "Arsenal",
-      "lawan": "Ipswich Town",
-      "kompetisi": "Premier League",
+      "tim": "Roma",
+      "lawan": "Frosinone",
+      "kompetisi": "Serie A",
       "kandang": true,
-      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "kickoff_utc": "2027-01-02T17:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Real Sociedad",
+      "lawan": "Osasuna",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Monza",
+      "lawan": "AC Milan",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T19:45:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Espanyol",
+      "lawan": "Barcelona",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Inter Milan",
+      "lawan": "Sassuolo",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T11:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Villarreal",
+      "lawan": "Sevilla",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T13:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Udinese",
+      "lawan": "Atalanta",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Como",
+      "lawan": "Lecce",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Real Madrid",
+      "lawan": "Getafe",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T15:15:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Parma",
+      "lawan": "Napoli",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T17:00:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Málaga",
+      "lawan": "Elche",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Racing de Santander",
+      "lawan": "Athletic Bilbao",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Bologna",
+      "lawan": "Juventus",
+      "kompetisi": "Serie A",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T19:45:00Z",
+      "sumber": "thesportsdb"
+    },
+    {
+      "tim": "Celta Vigo",
+      "lawan": "Deportivo de A Coruña",
+      "kompetisi": "La Liga",
+      "kandang": true,
+      "kickoff_utc": "2027-01-03T20:00:00Z",
       "sumber": "thesportsdb"
     }
   ]
